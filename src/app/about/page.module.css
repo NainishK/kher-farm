@@ -1,0 +1,143 @@
+.page {
+  padding-top: 80px;
+}
+
+.header {
+  padding: 60px 0 40px;
+  text-align: center;
+  background: linear-gradient(180deg, var(--green-200), var(--cream));
+}
+
+/* Story */
+.story {
+  padding: var(--section-padding);
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.storyContent h2 {
+  font-size: 2rem;
+  color: var(--dark-800);
+  margin-bottom: 24px;
+}
+
+.storyContent p {
+  font-size: 1.05rem;
+  color: var(--dark-600);
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+/* Values */
+.values {
+  padding: var(--section-padding);
+  background: linear-gradient(180deg, var(--cream), var(--green-200));
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.valueCard {
+  padding: 36px 28px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  transition: all var(--transition-smooth);
+  border: 1px solid transparent;
+}
+
+.valueCard:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+  border-color: var(--green-300);
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.valueCard h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark-800);
+  margin-bottom: 8px;
+}
+
+.valueCard p {
+  font-size: 0.9rem;
+  color: var(--dark-500);
+  line-height: 1.6;
+}
+
+/* Stats */
+.statsSection {
+  padding: 80px 0;
+  background: var(--green-900);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.statCard {
+  text-align: center;
+  padding: 32px;
+}
+
+.statNum {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--gold-500);
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  font-size: 0.95rem;
+  color: var(--green-300);
+}
+
+@media (max-width: 768px) {
+  .storyGrid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
