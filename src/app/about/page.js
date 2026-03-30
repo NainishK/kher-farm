@@ -3,8 +3,8 @@ import ScrollAnimator from '@/components/ScrollAnimator';
 import styles from './page.module.css';
 
 export const metadata = {
-  title: 'About Kher Farms — Our Story | Premium Alphonso Mangoes',
-  description: 'Learn about Kher Farms — a family-owned mango farm with 50+ years of heritage. Discover our organic farming practices and commitment to quality.',
+  title: 'About Kher Farm — Our Story | Premium Alphonso Mangoes',
+  description: 'Learn about Kher Farm — a family-owned mango farm with 50+ years of heritage. Discover our organic farming practices and commitment to quality.',
 };
 
 export default function AboutPage() {
@@ -29,7 +29,7 @@ export default function AboutPage() {
               <div className={styles.storyImage}>
                 <Image
                   src="/images/farm-scene.png"
-                  alt="Kher Farms mango orchard"
+                  alt="Kher Farm mango orchard"
                   width={600}
                   height={450}
                   className={styles.image}
@@ -40,8 +40,8 @@ export default function AboutPage() {
               <div className={styles.storyContent}>
                 <h2>From Generation to Generation</h2>
                 <p>
-                  Kher Farms was founded over five decades ago in the heart of Maharashtra&apos;s
-                  Konkan region — renowned for producing the world&apos;s finest Alphonso mangoes.
+                  Kher Farm was founded over five decades ago in Neware, Ratnagiri — in the heart
+                  of Maharashtra&apos;s Konkan region, renowned for producing the world&apos;s finest Alphonso mangoes.
                 </p>
                 <p>
                   What started as a small family orchard has grown into a thriving farm that

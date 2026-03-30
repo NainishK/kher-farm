@@ -17,7 +17,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Kher Farms — Premium Alphonso Mangoes | Farm to Table",
+  title: "Kher Farm — Premium Alphonso Mangoes | Farm to Table",
   description:
     "Experience the finest Alphonso mangoes, handpicked from our family farm. Order premium mango boxes, homemade pickles, and organic farm products. Direct farm-to-table delivery across India.",
   keywords: "Alphonso mangoes, mango box, organic mangoes, farm fresh, mango pickle, aam papad, Indian mangoes",
@@ -33,7 +33,7 @@ export default function RootLayout({ children }) {
           <Footer />
           {/* WhatsApp Floating Button */}
           <a
-            href="https://wa.me/919999999999"
+            href="https://wa.me/918530045283"
             target="_blank"
             rel="noopener noreferrer"
             className="whatsappFloat"

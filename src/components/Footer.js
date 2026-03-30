@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import styles from './Footer.module.css';
 
 export default function Footer() {
@@ -8,8 +9,8 @@ export default function Footer() {
         <div className={styles.grid}>
           <div className={styles.brand}>
             <div className={styles.logo}>
-              <span>🥭</span>
-              <span className={styles.logoText}>Kher Farms</span>
+              <Image src="/images/logo.jpeg" alt="Kher Farm Logo" width={36} height={36} style={{ borderRadius: '8px' }} />
+              <span className={styles.logoText}>Kher Farm</span>
             </div>
             <p className={styles.tagline}>
               From our farm to your table — premium Alphonso mangoes grown with love and care.
@@ -45,14 +46,14 @@ export default function Footer() {
 
           <div className={styles.linksCol}>
             <h4>Contact Us</h4>
-            <a href="tel:+919999999999">+91 99999 99999</a>
-            <a href="mailto:info@kherfarms.com">info@kherfarms.com</a>
-            <p>Kher Farms, Maharashtra, India</p>
+            <a href="tel:+918530045283">+91 85300 45283</a>
+            <a href="mailto:kherfarm@gmail.com">kherfarm@gmail.com</a>
+            <p>Neware, Ratnagiri, Maharashtra - 415620</p>
           </div>
         </div>
 
         <div className={styles.bottom}>
-          <p>© 2026 Kher Farms. All rights reserved.</p>
+          <p>© 2026 Kher Farm. All rights reserved.</p>
           <p>Made with ❤️ from India</p>
         </div>
       </div>

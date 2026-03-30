@@ -15,7 +15,7 @@ export default function Home() {
         <div className={styles.heroBg}>
           <Image
             src="/images/hero-farm.png"
-            alt="Kher Farms mango orchard"
+            alt="Kher Farm mango orchard"
             fill
             priority
             style={{ objectFit: 'cover' }}
@@ -167,7 +167,7 @@ export default function Home() {
                 <Link href="/products" className="btnGold">
                   Order Now 🥭
                 </Link>
-                <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" className="btnSecondary" style={{ borderColor: 'white', color: 'white' }}>
+                <a href="https://wa.me/918530045283" target="_blank" rel="noopener noreferrer" className="btnSecondary" style={{ borderColor: 'white', color: 'white' }}>
                   Chat with Us
                 </a>
               </div>

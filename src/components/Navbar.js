@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState, useEffect } from 'react';
 import { useCart } from '@/context/CartContext';
 import CartDrawer from './CartDrawer';
@@ -31,8 +32,8 @@ export default function Navbar() {
       <nav className={`${styles.navbar} ${scrolled ? styles.scrolled : ''}`}>
         <div className={`container ${styles.inner}`}>
           <Link href="/" className={styles.logo}>
-            <span className={styles.logoIcon}>🥭</span>
-            <span className={styles.logoText}>Kher Farms</span>
+            <Image src="/images/logo.jpeg" alt="Kher Farm Logo" width={40} height={40} className={styles.logoImg} />
+            <span className={styles.logoText}>Kher Farm</span>
           </Link>
 
           <div className={`${styles.navLinks} ${mobileOpen ? styles.open : ''}`}>

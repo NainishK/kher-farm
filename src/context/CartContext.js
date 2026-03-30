@@ -59,7 +59,7 @@ export function CartProvider({ children }) {
 
   const getWhatsAppMessage = useCallback(() => {
     if (items.length === 0) return '';
-    let msg = '🥭 *New Order from Kher Farms Website*\n\n';
+    let msg = '🥭 *New Order from Kher Farm Website*\n\n';
     items.forEach(item => {
       msg += `• ${item.name} (${item.subtitle}) × ${item.quantity} — ₹${(item.price * item.quantity).toLocaleString('en-IN')}\n`;
     });
@@ -68,7 +68,7 @@ export function CartProvider({ children }) {
   }, [items, totalPrice]);
 
   const getWhatsAppLink = useCallback(() => {
-    const phone = '919999999999'; // Replace with actual WhatsApp number
+    const phone = '918530045283';
     return `https://wa.me/${phone}?text=${getWhatsAppMessage()}`;
   }, [getWhatsAppMessage]);
 
